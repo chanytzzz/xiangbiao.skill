@@ -48,7 +48,7 @@
 
 ```bash
 # 方式1: 直接安装(推荐)
-npx skills add alchaincyf/xiangbiao-skill
+npx skills add chanytzzz/-skill
 
 # 方式2: 手动安装
 # 1. 下载 SKILL.md
@@ -256,7 +256,7 @@ xiangbiao-skill/
 2. **改进对话质量** - 分享你的使用体验和改进建议
 3. **扩展应用场景** - 补充典型对话案例
 
-提交 Pull Request 或 Issue 到: [GitHub仓库地址]
+提交 Pull Request 或 Issue 到: https://github.com/chanytzzz/-skill
 
 ---
 
